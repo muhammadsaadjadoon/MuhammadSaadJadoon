@@ -2,7 +2,7 @@
 
 # Muhammad Saad Jadoon
 
-### AI/ML and Generative AI Developer · Flutter and Full-Stack Web Developer · SEO Specialist
+### AI/ML and Generative AI Developer · Flutter and Full-Stack Web Developer · SEO Project Manager
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-muhammadsaadjadoon.netlify.app-056D4F?style=for-the-badge&logo=netlify&logoColor=white)](https://muhammadsaadjadoon.netlify.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-muhammad--saad--jadoon-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/muhammad-saad-jadoon/)
@@ -12,7 +12,9 @@
 
 ## 👋 About Me
 
-Assalam-o-Alaikum, I am Muhammad Saad Jadoon. I am a BS Artificial Intelligence student at the University of Haripur, and I build real products with AI, Flutter and the web. Along with my studies, I work at CloudLift Tech, where I lead SEO for four client websites and lead the WordPress team.
+Assalam-o-Alaikum, I am Muhammad Saad Jadoon. I am a BS Artificial Intelligence student at the University of Haripur, and I build real products with AI, Flutter and the web.
+
+At **CloudLift Tech**, I work as the **SEO Project Manager**, leading two departments under me: **SEO** and **Web**. I manage the complete SEO side across our client websites, lead the web team, and also work hands-on in web development whenever a project needs it.
 
 ## 🏆 Recognition
 
@@ -21,25 +23,25 @@ Assalam-o-Alaikum, I am Muhammad Saad Jadoon. I am a BS Artificial Intelligence 
 
 ## 🚀 Featured Projects
 
+- **[HisaabKitaab](https://github.com/muhammadsaadjadoon/HisaabKitaab):** Offline household expense manager with reports, exports and backup, rebuilt in Flutter
+- **[TapIn](https://github.com/muhammadsaadjadoon/TapIn):** Workforce attendance app for companies, built with Flutter and Firebase
 - **[EduNova-AI](https://github.com/muhammadsaadjadoon/EduNova-AI):** Turns study material into interactive quizzes using a fine-tuned T5 model
 - **[GazeGuard](https://github.com/muhammadsaadjadoon/GazeGuard):** Real-time webcam gaze and attention monitoring with MediaPipe and OpenCV
-- **[TapIn](https://github.com/muhammadsaadjadoon/TapIn):** Workforce attendance app for companies, built with Flutter and Firebase
-- **[HisaabKitaab](https://github.com/muhammadsaadjadoon/HisaabKitaab):** Offline household expense manager, rebuilt in Flutter
-- **[ResumeCraft AI](https://github.com/muhammadsaadjadoon/ResumeCraft-AI):** AI resume builder with templates, cloud sync and PDF export
-- **[CareerBase](https://github.com/muhammadsaadjadoon/CareerBase):** Internship management workspace for administrators and interns
+- **[Credora](https://github.com/muhammadsaadjadoon/CodeAlpha_Tasks/tree/main/CodeAlpha_Credit%20Scoring%20Model):** Machine learning credit risk intelligence platform, built during my CodeAlpha ML internship
+- **[CodeFix AI](https://github.com/muhammadsaadjadoon/DecodeLabs_Tasks/tree/main/DecodeLab-Intelligent%20Code%20Reviewer%20and%20Explainer):** AI code reviewer and explainer, built during my DecodeLabs Generative AI internship
 
 ## 🛠️ Tech Stack
 
-- **AI/ML:** Python, Generative AI, MediaPipe, OpenCV, FastAPI
+- **AI/ML:** Python, Machine Learning, Generative AI, MediaPipe, OpenCV, FastAPI
 - **Mobile:** Flutter, Dart, Firebase
 - **Web:** HTML5, CSS3, JavaScript, WordPress
-- **Growth:** Technical SEO, on-page SEO, keyword research, digital marketing
+- **Management and Growth:** SEO project management, technical SEO, keyword research, digital marketing
 
 ## 💼 Experience
 
-- **CloudLift Tech:** Web and App Developer, SEO Specialist and WordPress Team Lead
+- **CloudLift Tech:** SEO Project Manager, leading the SEO and Web departments
 - **be RYZEL:** Full Stack Digital Marketing and Web Development Specialist
-- **CodeAlpha:** Artificial Intelligence Intern
+- **CodeAlpha:** Machine Learning Intern
 - **DecodeLabs:** Generative AI Intern
 - **Internee.pk:** Flutter mobile app development
 
