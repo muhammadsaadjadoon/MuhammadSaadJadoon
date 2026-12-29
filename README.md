@@ -2,7 +2,7 @@
 
 # Muhammad Saad Jadoon
 
-### AI/ML and Generative AI Developer · Flutter and Full-Stack Web Developer · SEO Project Manager
+### AI/ML and Generative AI Developer · Flutter and Full-Stack Web Developer 
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-muhammadsaadjadoon.netlify.app-056D4F?style=for-the-badge&logo=netlify&logoColor=white)](https://muhammadsaadjadoon.netlify.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-muhammad--saad--jadoon-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/muhammad-saad-jadoon/)
