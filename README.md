@@ -8,7 +8,7 @@ This portfolio is a reflection of my academic journey, technical growth, profess
 
 Explore the complete portfolio:
 
-**[Visit My Portfolio](muhammadsaadjadoon.netlify.app)**
+**[Visit My Portfolio](https://muhammadsaadjadoon.netlify.app/)**
 
 ## ✨ About the Portfolio
 
@@ -30,6 +30,7 @@ The website is designed to provide a clear and professional overview of my profi
 - JavaScript
 - Responsive Web Design
 - Netlify
+- Netlify Forms and Netlify Functions
 
 The portfolio is fully responsive and optimized for desktop, laptop, tablet, and mobile devices.
 

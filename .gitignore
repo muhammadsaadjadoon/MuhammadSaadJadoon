@@ -1,0 +1,12 @@
+# Netlify and Node
+.netlify/
+node_modules/
+
+# Environment
+.env
+.env.*
+!.env.example
+
+# Operating system
+.DS_Store
+Thumbs.db
