@@ -12,9 +12,9 @@
 
 ## 👋 About Me
 
-Assalam-o-Alaikum, I am Muhammad Saad Jadoon. I am a BS Artificial Intelligence student at the University of Haripur, and I build real products with AI, Flutter and the web.
+Assalam-o-Alaikum, I am Muhammad Saad Jadoon, a BS Artificial Intelligence student at the University of Haripur. I build software with AI, Flutter and modern web technologies, and I enjoy turning ideas into products that people actually use.
 
-At **CloudLift Tech**, I work as the **SEO Project Manager**, leading two departments under me: **SEO** and **Web**. I manage the complete SEO side across our client websites, lead the web team, and also work hands-on in web development whenever a project needs it.
+Professionally, I work at **CloudLift Tech** as the **SEO Project Manager**. Two departments report to me, **SEO** and **Web**. I plan and manage SEO for our client websites, guide the web team on delivery and quality, and step into web development myself when a project needs an extra hand.
 
 ## 🏆 Recognition
 
