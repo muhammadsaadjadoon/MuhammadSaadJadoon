@@ -39,28 +39,11 @@ Professionally, I work at **CloudLift Tech** as the **SEO Project Manager**. Two
 
 ## 💼 Experience
 
-**CloudLift Tech: SEO Project Manager**
-Leading the SEO and Web departments. I manage SEO strategy and execution for four client websites, supervise the web team, and contribute to web and app development projects.
-
-**be RYZEL: Full Stack Digital Marketing and Web Development Specialist**
-Worked on digital marketing and web development for international clients, including marketing support for Sarasota Box Office in the United States.
-
-**CodeAlpha: Machine Learning Intern**
-Built four full-stack machine learning products, including Credora, HeartTrack, INFLECT and WriteLens, each with a trained model, FastAPI backend and web frontend.
-
-**DecodeLabs: Generative AI Intern**
-Built four Generative AI applications, including Oryn, Prismora, CodeFix AI and Lexora, using FastAPI and Google Gemini.
-
-**Internee.pk: Flutter Mobile App Development**
-Built Flutter mobile app projects as part of the Internee.pk internship program.
-
-**Telephone Industries of Pakistan: Network Engineering Intern**
-Completed an internship in network engineering at TIP, Haripur.
-
-## 🎓 Education
-
-**BS Artificial Intelligence, University of Haripur**
-Current CGPA: 3.98
+- **CloudLift Tech:** SEO Project Manager, leading the SEO and Web departments
+- **be RYZEL:** Full Stack Digital Marketing and Web Development Specialist
+- **CodeAlpha:** Machine Learning Intern
+- **DecodeLabs:** Generative AI Intern
+- **Internee.pk:** Flutter mobile app development
 
 ## 🤝 Connect With Me
 
