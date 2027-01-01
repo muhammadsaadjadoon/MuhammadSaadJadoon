@@ -40,7 +40,7 @@ Professionally, I work at **CloudLift Tech** as the **SEO Project Manager**. Two
 ## 💼 Experience
 
 - **CloudLift Tech:** SEO Project Manager, leading the SEO and Web departments,
-                      - app development and AI automation 
+                      <br> app development and AI automation 
 - **be RYZEL:** Full Stack Digital Marketing and Web Development Specialist
 
 ## 🤝 Connect With Me
